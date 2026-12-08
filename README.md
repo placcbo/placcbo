@@ -8,7 +8,7 @@ I enjoy understanding how things work under the hood — from HTTP requests and 
 
 ## 💼 What I'm Building
 
-🚀 **[GetDraftly](https://getdraftly.xyz)** – A platform I'm building to help people create and manage professional resumes.
+🚀 driftcv.com – A platform I'm building to help people create and manage professional resumes.
 
 GetDraftly is also my opportunity to apply what I'm learning about backend engineering in a real-world project — designing APIs, working with PostgreSQL, handling authentication, and building reliable backend systems.
 
